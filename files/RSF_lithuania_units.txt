@@ -1,0 +1,23 @@
+# Lithuanian light cavalry - unique Age 1 noble levy unit (RSF).
+# Fast, terrain-savvy raiders: a modest edge in home forests/woods, but FRAGILE in a
+# stand-up fight (takes extra casualties). A skirmish/raiding unit, not a deathstack.
+a_lithuanian_cavalry = {
+	copy_from = a_age_1_traditions_light_cavalry
+	is_special = yes
+	buildable = no
+	levy = yes
+
+	movement_speed = 1.0
+	initiative = 2
+
+	# fragile light horse - loses more in pitched battle than the knights it replaces
+	strength_damage_taken = 0.15
+	morale_damage_taken = 0.10
+
+	combat = {
+		forest = 0.10
+		woods = 0.10
+	}
+
+	gfx_tags = { spear_tag light_tag }
+}

@@ -1,0 +1,68 @@
+﻿l_english:
+
+ # Rurikid branch
+ rurikovich_dynasty: "Rurikovich"
+
+ # Moscow boyar dynasties
+ velyaminov_dynasty: "Velyaminov"
+ morozov_dynasty: "Morozov"
+ koshkin_dynasty: "Koshkin"
+ byakontov_dynasty: "Byakontov"
+ kvashnin_dynasty: "Kvashnin"
+
+ # Tver boyar dynasties
+ akinfov_dynasty: "Akinfov"
+ shetnev_dynasty: "Shetnev"
+ martemyanovich_dynasty: "Martemyanovich"
+
+ # Novgorod boyar dynasties
+ mishinich_dynasty: "Mishinich"
+ varfolomeevich_dynasty: "Varfolomeevich"
+ akhmyl_dynasty: "Akhmyl"
+
+ # Ryazan boyar dynasties
+ shilovsky_dynasty: "Shilovsky"
+ rostovtsev_dynasty: "Rostovtsev"
+ olgov_dynasty: "Olgov"
+
+ # Smolensk boyar dynasties
+ zhiroslavsky_dynasty: "Zhiroslavsky"
+ korovin_dynasty: "Korovin"
+ vsevolodov_dynasty: "Vsevolodov"
+
+ # Vladimir boyar dynasties
+ borisokov_dynasty: "Borisokov"
+ simeonov_dynasty: "Simeonov"
+
+ # Suzdal boyar dynasties
+ volkov_dynasty: "Volkov"
+ zimin_dynasty: "Zimin"
+
+ # Yaroslavl boyar dynasties
+ ushakov_dynasty: "Ushakov"
+ knyazev_dynasty: "Knyazev"
+
+ # Bryansk boyar dynasties
+ zverev_dynasty: "Zverev"
+ kravtsov_dynasty: "Kravtsov"
+
+ # Chernigov boyar dynasties
+ gorizontov_dynasty: "Gorizontov"
+ korzh_dynasty: "Korzh"
+
+ # Kyiv boyar dynasties
+ pyatnitsky_dynasty: "Pyatnitsky"
+ vyshhorodsky_dynasty: "Vyshhorodsky"
+
+ # Volhynia boyar dynasties
+ ostrozky_dynasty: "Ostrozky"
+ lutsky_dynasty: "Lutsky"
+
+ # Galicia boyar dynasties
+ dedko_dynasty: "Dedko"
+ semenets_dynasty: "Semenets"
+ volodko_dynasty: "Volodko"
+
+ # Lithuanian noble dynasties
+ gastold_dynasty: "Gastold"
+ mantigird_dynasty: "Mantigird"

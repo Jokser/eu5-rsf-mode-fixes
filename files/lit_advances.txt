@@ -1,0 +1,48 @@
+
+# ----- Lithuanian crusade-era military advances (RSF) -----
+
+lit_the_wildnis = { # the depopulated forest-and-marsh frontier wears down crusader raids
+	content_priority = 950
+	age = age_1_traditions
+	icon = alchemy_advance
+
+	potential = {
+		has_or_had_tag = LIT
+	}
+
+	requires = feudalism_advance
+
+	global_hostile_attrition = 1
+	ai_weight = { add = 20 }
+}
+
+lit_hardened_warriors = { # ferocious, battle-hardened warriors of the pagan war-host
+	content_priority = 700
+	age = age_1_traditions
+
+	potential = {
+		has_or_had_tag = LIT
+	}
+
+	requires = lit_the_wildnis
+
+	discipline = 0.05
+	ai_weight = { add = 10 }
+}
+
+unlock_lithuanian_cavalry_advance = { # unlocks the unique Lithuanian light cavalry levy (mirrors the English longbow advances)
+	content_priority = 900
+	age = age_1_traditions
+
+	potential = {
+		OR = {
+			has_or_had_tag = LIT
+			culture = { has_culture_group = culture_group:lithuanian_group }
+		}
+	}
+
+	requires = horse_riding_advance
+
+	unlock_levy = levy_lithuanian_cavalry
+	ai_weight = { add = 20 }
+}

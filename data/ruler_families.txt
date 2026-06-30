@@ -1,0 +1,198 @@
+	yrv_agrafena_ivanovna = {	#Wife of Yaroslav Ivanovich
+		first_name = { name = name_agatha }
+		culture = muscovite
+		religion = orthodox
+		female = yes
+		birth_date = 1288.1.1
+		birth = yuryev_polsky
+		spouse = yrv_yaroslav_ivanovich_rurikovich
+		dynasty = rurikovich_dynasty
+		tag = YRV
+	}
+	yrv_ivan_yaroslavich_rurikovich = {	#Son and Heir
+		first_name = { name = name_john }
+		last_name = { name = Yaroslavich }
+		culture = muscovite
+		religion = orthodox
+		birth_date = 1315.1.1
+		birth = yuryev_polsky
+		father = yrv_yaroslav_ivanovich_rurikovich
+		mother = yrv_agrafena_ivanovna
+		dynasty = rurikovich_dynasty
+		tag = YRV
+	}
+	yrv_anna_yaroslavna = {	#Daughter
+		first_name = { name = name_anna }
+		culture = muscovite
+		religion = orthodox
+		female = yes
+		birth_date = 1319.1.1
+		birth = yuryev_polsky
+		father = yrv_yaroslav_ivanovich_rurikovich
+		mother = yrv_agrafena_ivanovna
+		dynasty = rurikovich_dynasty
+		tag = YRV
+	}
+	glm_darya_ivanovna = {	#Wife of Ivan Fyodorovich
+		first_name = { name = name_daria }
+		culture = muscovite
+		religion = orthodox
+		female = yes
+		birth_date = 1300.1.1
+		birth = dmitrov
+		spouse = glm_ivan_fyodorovich_rurikovich
+		dynasty = rurikovich_dynasty
+		tag = GLM
+	}
+	glm_fyodor_ivanovich_rurikovich = {	#Son and Heir
+		first_name = { name = name_theodore }
+		last_name = { name = Ivanovich }
+		culture = muscovite
+		religion = orthodox
+		birth_date = 1322.1.1
+		birth = dmitrov
+		father = glm_ivan_fyodorovich_rurikovich
+		mother = glm_darya_ivanovna
+		dynasty = rurikovich_dynasty
+		tag = GLM
+	}
+	glm_elena_ivanovna = {	#Daughter
+		first_name = { name = name_helen }
+		culture = muscovite
+		religion = orthodox
+		female = yes
+		birth_date = 1325.1.1
+		birth = dmitrov
+		father = glm_ivan_fyodorovich_rurikovich
+		mother = glm_darya_ivanovna
+		dynasty = rurikovich_dynasty
+		tag = GLM
+	}
+	kch_vasilisa_kachanova = {	#Wife of Panteleimon Mstislavich
+		first_name = { name = name_vasilisa }
+		culture = severian
+		religion = orthodox
+		female = yes
+		birth_date = 1292.1.1
+		birth = karachev
+		spouse = kch_panteleimon_mstislavich_rurikovich
+		dynasty = rurikovich_dynasty
+		tag = KCH
+	}
+	kch_elena_panteleimonovna = {	#Daughter
+		first_name = { name = name_helen }
+		culture = severian
+		religion = orthodox
+		female = yes
+		birth_date = 1318.1.1
+		birth = karachev
+		father = kch_panteleimon_mstislavich_rurikovich
+		mother = kch_vasilisa_kachanova
+		dynasty = rurikovich_dynasty
+		tag = KCH
+	}
+	nsl_anastasia_semyonovna = {	#Wife of Semyon Alexandrovich
+		first_name = { name = name_anastasia }
+		culture = severian
+		religion = orthodox
+		female = yes
+		birth_date = 1303.1.1
+		birth = novosil
+		spouse = nsl_semyon_alexandrovich_rurikovich
+		dynasty = rurikovich_dynasty
+		tag = NSL
+	}
+	nsl_mikhail_semyonovich_rurikovich = {	#Son and Heir
+		first_name = { name = name_michael }
+		last_name = { name = Semyonovich }
+		culture = severian
+		religion = orthodox
+		birth_date = 1328.1.1
+		birth = novosil
+		father = nsl_semyon_alexandrovich_rurikovich
+		mother = nsl_anastasia_semyonovna
+		dynasty = rurikovich_dynasty
+		tag = NSL
+	}
+	nsl_sofya_semyonovna = {	#Daughter
+		first_name = { name = name_sophia }
+		culture = severian
+		religion = orthodox
+		female = yes
+		birth_date = 1331.1.1
+		birth = novosil
+		father = nsl_semyon_alexandrovich_rurikovich
+		mother = nsl_anastasia_semyonovna
+		dynasty = rurikovich_dynasty
+		tag = NSL
+	}
+	smo_elena_ivanovna = {	#Wife of Ivan Alexandrovich
+		first_name = { name = name_helen }
+		culture = smolenskian_culture
+		religion = orthodox
+		female = yes
+		birth_date = 1290.1.1
+		birth = smolensk
+		spouse = smo_ivan_alexandrovich_rurikovich
+		dynasty = rurikovich_dynasty
+		tag = SMO
+	}
+	smo_svyatoslav_ivanovich_rurikovich = {	#Son and Heir
+		first_name = { name = name_svyatoslav }
+		last_name = { name = Ivanovich }
+		culture = smolenskian_culture
+		religion = orthodox
+		birth_date = 1312.1.1
+		birth = smolensk
+		father = smo_ivan_alexandrovich_rurikovich
+		mother = smo_elena_ivanovna
+		dynasty = rurikovich_dynasty
+		tag = SMO
+	}
+	smo_vasilisa_ivanovna = {	#Daughter
+		first_name = { name = name_vasilisa }
+		culture = smolenskian_culture
+		religion = orthodox
+		female = yes
+		birth_date = 1315.1.1
+		birth = smolensk
+		father = smo_ivan_alexandrovich_rurikovich
+		mother = smo_elena_ivanovna
+		dynasty = rurikovich_dynasty
+		tag = SMO
+	}
+	kie_mariya_fiodorovna = {	#Wife of Teodoras Ivanovich
+		first_name = { name = name_mary }
+		culture = ruthenian
+		religion = orthodox
+		female = yes
+		birth_date = 1315.1.1
+		birth = kyiv
+		spouse = kie_teodoras_ivanovich_rurikovich
+		dynasty = rurikovich_dynasty
+		tag = KIE
+	}
+	kie_roman_teodorovich_rurikovich = {	#Son and Heir
+		first_name = { name = name_roman }
+		last_name = { name = Teodorovich }
+		culture = ruthenian
+		religion = orthodox
+		birth_date = 1333.1.1
+		birth = kyiv
+		father = kie_teodoras_ivanovich_rurikovich
+		mother = kie_mariya_fiodorovna
+		dynasty = rurikovich_dynasty
+		tag = KIE
+	}
+	kie_anastasia_teodorovna = {	#Daughter
+		first_name = { name = name_anastasia }
+		culture = ruthenian
+		religion = orthodox
+		female = yes
+		birth_date = 1335.1.1
+		birth = kyiv
+		father = kie_teodoras_ivanovich_rurikovich
+		mother = kie_mariya_fiodorovna
+		dynasty = rurikovich_dynasty
+		tag = KIE
+	}

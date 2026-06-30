@@ -1,0 +1,13 @@
+# Lithuanian light cavalry - unique Age 1 noble levy (RSF).
+# The "000_" filename makes this load FIRST, so in the combined "pick first valid"
+# levy list it is checked before the generic noble levies (mailed knights / noble
+# cavalry). Gated to Age 1 + Lithuanian noble pops, so it replaces their mailed
+# knights only in Age 1; from Age 2 they fall back to the normal plated knights.
+levy_lithuanian_cavalry = {
+	size = 0.15
+	country_allow = { current_age = age_1_traditions }
+	allowed_pop_type = nobles
+	allowed_culture = aukstaitian
+	allowed_culture = samogitian
+	unit = a_lithuanian_cavalry
+}

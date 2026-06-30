@@ -1,0 +1,326 @@
+	mos_velyaminov_head = {	#Vasily Protasyevich Velyaminov - of the Moscow tysyatsky line
+		first_name = { name = name_basil }
+		last_name = { name = Protasyevich }
+		culture = muscovite
+		religion = orthodox
+		birth_date = 1300.1.1
+		birth = moscow
+		dynasty = velyaminov_dynasty
+		spouse = mos_velyaminov_wife
+		tag = MOS
+	}
+	mos_velyaminov_wife = {	#wife (name not recorded by sources)
+		first_name = { name = name_mary }
+		culture = muscovite
+		religion = orthodox
+		female = yes
+		birth_date = 1304.1.1
+		birth = moscow
+		spouse = mos_velyaminov_head
+		tag = MOS
+	}
+	mos_velyaminov_son = {	#Vasily Vasilyevich Velyaminov - last tysyatsky of Moscow (d.1374)
+		first_name = { name = name_basil }
+		last_name = { name = Vasilyevich }
+		culture = muscovite
+		religion = orthodox
+		birth_date = 1322.1.1
+		birth = moscow
+		father = mos_velyaminov_head
+		mother = mos_velyaminov_wife
+		dynasty = velyaminov_dynasty
+		tag = MOS
+	}
+	mos_velyaminov_dau = {	#Alexandra Velyaminova - future 2nd wife of Gd Prince Ivan II, mother of Dmitry Donskoy (d.1364)
+		first_name = { name = name_alexandra }
+		culture = muscovite
+		religion = orthodox
+		female = yes
+		birth_date = 1326.1.1
+		birth = moscow
+		father = mos_velyaminov_head
+		mother = mos_velyaminov_wife
+		dynasty = velyaminov_dynasty
+		tag = MOS
+	}
+	mos_koshkin_head = {	#Andrei Ivanovich Kobyla - ancestor of the Romanovs (documented 1347)
+		first_name = { name = name_andrew }
+		last_name = { name = Kobyla }
+		culture = muscovite
+		religion = orthodox
+		birth_date = 1295.1.1
+		birth = moscow
+		dynasty = koshkin_dynasty
+		spouse = mos_koshkin_wife
+		tag = MOS
+	}
+	mos_koshkin_wife = {	#wife (name not recorded)
+		first_name = { name = name_mary }
+		culture = muscovite
+		religion = orthodox
+		female = yes
+		birth_date = 1300.1.1
+		birth = moscow
+		spouse = mos_koshkin_head
+		tag = MOS
+	}
+	mos_koshkin_son = {	#Semyon Zherebets - eldest son of Andrei Kobyla
+		first_name = { name = name_simeon }
+		last_name = { name = Zherebets }
+		culture = muscovite
+		religion = orthodox
+		birth_date = 1322.1.1
+		birth = moscow
+		father = mos_koshkin_head
+		mother = mos_koshkin_wife
+		dynasty = koshkin_dynasty
+		tag = MOS
+	}
+	mos_koshkin_dau = {	#daughter (best-effort reconstruction)
+		first_name = { name = name_anna }
+		culture = muscovite
+		religion = orthodox
+		female = yes
+		birth_date = 1326.1.1
+		birth = moscow
+		father = mos_koshkin_head
+		mother = mos_koshkin_wife
+		dynasty = koshkin_dynasty
+		tag = MOS
+	}
+	mos_byakontov_head = {	#Fyodor Byakont - boyar who came from Chernigov to Moscow, father of Metropolitan Alexius
+		first_name = { name = name_theodore }
+		last_name = { name = Byakont }
+		culture = muscovite
+		religion = orthodox
+		birth_date = 1276.1.1
+		birth = moscow
+		dynasty = byakontov_dynasty
+		spouse = mos_byakontov_wife
+		tag = MOS
+	}
+	mos_byakontov_wife = {	#Maria - wife of Fyodor Byakont (mother of Metropolitan Alexius)
+		first_name = { name = name_mary }
+		culture = muscovite
+		religion = orthodox
+		female = yes
+		birth_date = 1282.1.1
+		birth = moscow
+		spouse = mos_byakontov_head
+		tag = MOS
+	}
+	mos_byakontov_son = {	#Alexander Pleshcheev - founder of the Pleshcheev line
+		first_name = { name = name_alexander }
+		last_name = { name = Pleshcheev }
+		culture = muscovite
+		religion = orthodox
+		birth_date = 1326.1.1
+		birth = moscow
+		father = mos_byakontov_head
+		mother = mos_byakontov_wife
+		dynasty = byakontov_dynasty
+		tag = MOS
+	}
+	mos_byakontov_dau = {	#daughter (best-effort reconstruction)
+		first_name = { name = name_theodora }
+		culture = muscovite
+		religion = orthodox
+		female = yes
+		birth_date = 1328.1.1
+		birth = moscow
+		father = mos_byakontov_head
+		mother = mos_byakontov_wife
+		dynasty = byakontov_dynasty
+		tag = MOS
+	}
+	mos_kvashnin_head = {	#Rodion Nestorovich - boyar of Ivan Kalita, governor of Volok Lamsky (1332)
+		first_name = { name = Rodion }
+		last_name = { name = Nestorovich }
+		culture = muscovite
+		religion = orthodox
+		birth_date = 1280.1.1
+		birth = moscow
+		dynasty = kvashnin_dynasty
+		spouse = mos_kvashnin_wife
+		tag = MOS
+	}
+	mos_kvashnin_wife = {	#wife (name not recorded)
+		first_name = { name = name_xenia }
+		culture = muscovite
+		religion = orthodox
+		female = yes
+		birth_date = 1290.1.1
+		birth = moscow
+		spouse = mos_kvashnin_head
+		tag = MOS
+	}
+	mos_kvashnin_son = {	#Ivan Rodionovich Kvashnya - eponym of the Kvashnin family (fought at Kulikovo 1380)
+		first_name = { name = name_john }
+		last_name = { name = Kvashnya }
+		culture = muscovite
+		religion = orthodox
+		birth_date = 1330.1.1
+		birth = moscow
+		father = mos_kvashnin_head
+		mother = mos_kvashnin_wife
+		dynasty = kvashnin_dynasty
+		tag = MOS
+	}
+	mos_kvashnin_dau = {	#daughter (best-effort reconstruction)
+		first_name = { name = name_daria }
+		culture = muscovite
+		religion = orthodox
+		female = yes
+		birth_date = 1325.1.1
+		birth = moscow
+		father = mos_kvashnin_head
+		mother = mos_kvashnin_wife
+		dynasty = kvashnin_dynasty
+		tag = MOS
+	}
+	tve_akinfov_head = {	#Fyodor Akinfovich - son of Akinf the Great, boyar of Tver (d. after 1340)
+		first_name = { name = name_theodore }
+		last_name = { name = Akinfovich }
+		culture = muscovite
+		religion = orthodox
+		birth_date = 1285.1.1
+		birth = tver
+		dynasty = akinfov_dynasty
+		spouse = tve_akinfov_wife
+		tag = TVE
+	}
+	tve_akinfov_wife = {	#wife (name not recorded)
+		first_name = { name = name_mary }
+		culture = muscovite
+		religion = orthodox
+		female = yes
+		birth_date = 1292.1.1
+		birth = tver
+		spouse = tve_akinfov_head
+		tag = TVE
+	}
+	tve_akinfov_son = {	#son of Fyodor Akinfovich (best-effort reconstruction)
+		first_name = { name = name_michael }
+		last_name = { name = Fyodorovich }
+		culture = muscovite
+		religion = orthodox
+		birth_date = 1318.1.1
+		birth = tver
+		father = tve_akinfov_head
+		mother = tve_akinfov_wife
+		dynasty = akinfov_dynasty
+		tag = TVE
+	}
+	tve_akinfov_dau = {	#daughter (best-effort reconstruction)
+		first_name = { name = name_anna }
+		culture = muscovite
+		religion = orthodox
+		female = yes
+		birth_date = 1322.1.1
+		birth = tver
+		father = tve_akinfov_head
+		mother = tve_akinfov_wife
+		dynasty = akinfov_dynasty
+		tag = TVE
+	}
+	nov_mishinich_head = {	#Varfolomey Yuryevich - posadnik of Novgorod, of the Mishinich family (d.1342)
+		first_name = { name = Varfolomey }
+		last_name = { name = Yuryevich }
+		culture = novgorodian
+		religion = orthodox
+		birth_date = 1278.1.1
+		birth = novgorod
+		dynasty = mishinich_dynasty
+		spouse = nov_mishinich_wife
+		tag = NOV
+	}
+	nov_mishinich_wife = {	#wife (name not recorded)
+		first_name = { name = name_mary }
+		culture = novgorodian
+		religion = orthodox
+		female = yes
+		birth_date = 1284.1.1
+		birth = novgorod
+		spouse = nov_mishinich_head
+		tag = NOV
+	}
+	nov_mishinich_son = {	#Luka Varfolomeyevich - son of the posadnik (d.1342)
+		first_name = { name = Luka }
+		last_name = { name = Varfolomeyevich }
+		culture = novgorodian
+		religion = orthodox
+		birth_date = 1300.1.1
+		birth = novgorod
+		father = nov_mishinich_head
+		mother = nov_mishinich_wife
+		dynasty = mishinich_dynasty
+		tag = NOV
+	}
+	nov_mishinich_grandson = {	#Ontsifor Lukinich - future posadnik of Novgorod (d.1367)
+		first_name = { name = name_ontsifor }
+		last_name = { name = Lukinich }
+		culture = novgorodian
+		religion = orthodox
+		birth_date = 1318.1.1
+		birth = novgorod
+		father = nov_mishinich_son
+		dynasty = mishinich_dynasty
+		tag = NOV
+	}
+	nov_mishinich_dau = {	#daughter (best-effort reconstruction)
+		first_name = { name = name_anna }
+		culture = novgorodian
+		religion = orthodox
+		female = yes
+		birth_date = 1320.1.1
+		birth = novgorod
+		father = nov_mishinich_head
+		mother = nov_mishinich_wife
+		dynasty = mishinich_dynasty
+		tag = NOV
+	}
+	hal_dedko_head = {	#Dmytro Dedko - Galician voivode and de facto ruler of Galicia (1340s)
+		first_name = { name = name_demetrius }
+		last_name = { name = Dedko }
+		culture = halychian_culture
+		religion = orthodox
+		birth_date = 1290.1.1
+		birth = lviv
+		dynasty = dedko_dynasty
+		spouse = hal_dedko_wife
+		tag = HAL
+	}
+	hal_dedko_wife = {	#wife (name not recorded)
+		first_name = { name = name_mary }
+		culture = halychian_culture
+		religion = orthodox
+		female = yes
+		birth_date = 1296.1.1
+		birth = lviv
+		spouse = hal_dedko_head
+		tag = HAL
+	}
+	hal_dedko_son = {	#son of Dmytro Dedko (best-effort reconstruction)
+		first_name = { name = name_john }
+		last_name = { name = Dmytrovych }
+		culture = halychian_culture
+		religion = orthodox
+		birth_date = 1320.1.1
+		birth = lviv
+		father = hal_dedko_head
+		mother = hal_dedko_wife
+		dynasty = dedko_dynasty
+		tag = HAL
+	}
+	hal_dedko_dau = {	#daughter (best-effort reconstruction)
+		first_name = { name = name_anna }
+		culture = halychian_culture
+		religion = orthodox
+		female = yes
+		birth_date = 1323.1.1
+		birth = lviv
+		father = hal_dedko_head
+		mother = hal_dedko_wife
+		dynasty = dedko_dynasty
+		tag = HAL
+	}

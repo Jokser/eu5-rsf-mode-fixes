@@ -1,0 +1,3 @@
+﻿l_english:
+ NOT_FELLOW_SUBJECT: "Not a subject of [SCOPE.sCountry('target').GetName] — no stake in this revolt"
+ ALLIED_WITH_LEADER: "Allied with [SCOPE.sInternationalOrganization('recipient').GetLeaderCountry.GetName] — committed to the cause"
